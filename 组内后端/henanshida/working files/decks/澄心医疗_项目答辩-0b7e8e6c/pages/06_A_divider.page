@@ -1,0 +1,181 @@
+pageType: chapter
+background:
+  type: solid
+  color: '#174E4B'
+elements:
+- elementId: bg
+  elementType: shape
+  bounds:
+  - 0
+  - 0
+  - 960
+  - 540
+  shapeName: rect
+  fill:
+    type: solid
+    color: '#174E4B'
+- elementId: rust
+  elementType: shape
+  bounds:
+  - 0
+  - 0
+  - 15
+  - 540
+  shapeName: rect
+  fill:
+    type: solid
+    color: '#C46542'
+- elementId: part
+  elementType: text
+  bounds:
+  - 58
+  - 47
+  - 500
+  - 22
+  content:
+    text: PART 01  /  TEAM RELAY
+    fontSize: 11
+    color: '#BFD0C7'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - left
+    - top
+- elementId: member
+  elementType: text
+  bounds:
+  - 58
+  - 119
+  - 170
+  - 44
+  content:
+    text: 第一部分
+    fontSize: 32
+    color: '#E9B49D'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - left
+    - top
+- elementId: title
+  elementType: text
+  bounds:
+  - 245
+  - 113
+  - 650
+  - 55
+  content:
+    text: 后端与系统管理
+    fontSize: 34
+    color: '#FFFDF8'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - left
+    - top
+- elementId: subtitle
+  elementType: text
+  bounds:
+  - 245
+  - 180
+  - 630
+  - 32
+  content:
+    text: 先把身份、权限和系统基础能力讲清楚
+    fontSize: 18
+    color: '#D8E4DC'
+    bold: false
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - left
+    - top
+- elementId: line
+  elementType: line
+  bounds:
+  - 58
+  - 257
+  - 840
+  - 1
+  viewBox:
+  - 840
+  - 1
+  points: 0,0.5 840,0.5
+  curve: sharp
+  border:
+    style: solid
+    width: 1
+    color: '#688D83'
+- elementId: topics-title
+  elementType: text
+  bounds:
+  - 58
+  - 292
+  - 150
+  - 24
+  content:
+    text: 本部分讲解内容
+    fontSize: 15
+    color: '#BFD0C7'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - left
+    - top
+- elementId: topics
+  elementType: text
+  bounds:
+  - 58
+  - 336
+  - 660
+  - 90
+  content:
+    text: '01  登录鉴权与三类身份跳转
+
+      02  角色菜单、系统接口与统一异常'
+    fontSize: 18
+    color: '#FFFDF8'
+    bold: false
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.65
+    align:
+    - left
+    - top
+- elementId: time
+  elementType: text
+  bounds:
+  - 760
+  - 290
+  - 135
+  - 30
+  content:
+    text: 约 2 分钟
+    fontSize: 18
+    color: '#E9B49D'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - right
+    - top
+- elementId: handoff
+  elementType: text
+  bounds:
+  - 58
+  - 470
+  - 700
+  - 25
+  content:
+    text: 讲完本部分后，由第二部分 接续讲解
+    fontSize: 14
+    color: '#D8E4DC'
+    bold: false
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - left
+    - top

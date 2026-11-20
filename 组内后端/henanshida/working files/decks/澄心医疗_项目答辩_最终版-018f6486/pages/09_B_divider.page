@@ -1,0 +1,148 @@
+pageType: chapter
+background:
+  type: solid
+  color: "#174E4B"
+elements:
+  - elementId: bg
+    elementType: shape
+    bounds:
+      - 0
+      - 0
+      - 960
+      - 540
+    shapeName: rect
+    fill:
+      type: solid
+      color: "#174E4B"
+  - elementId: rust
+    elementType: shape
+    bounds:
+      - 0
+      - 0
+      - 15
+      - 540
+    shapeName: rect
+    fill:
+      type: solid
+      color: "#C46542"
+  - elementId: part
+    elementType: text
+    bounds:
+      - 58
+      - 47
+      - 500
+      - 22
+    content:
+      text: PART 02  /  TEAM RELAY
+      fontSize: 11
+      color: "#BFD0C7"
+      bold: true
+      fontFamily: Microsoft YaHei
+      lineHeight: 1.2
+      align:
+        - left
+        - top
+  - elementId: member
+    elementType: text
+    bounds:
+      - 58
+      - 119
+      - 170
+      - 44
+    content:
+      text: 第二部分
+      fontSize: 32
+      color: "#E9B49D"
+      bold: true
+      fontFamily: Microsoft YaHei
+      lineHeight: 1.2
+      align:
+        - left
+        - top
+  - elementId: title
+    elementType: text
+    bounds:
+      - 245
+      - 113
+      - 650
+      - 55
+    content:
+      text: 后端业务与数据库
+      fontSize: 34
+      color: "#FFFDF8"
+      bold: true
+      fontFamily: Microsoft YaHei
+      lineHeight: 1.2
+      align:
+        - left
+        - top
+  - elementId: subtitle
+    elementType: text
+    bounds:
+      - 245
+      - 180
+      - 630
+      - 32
+    content:
+      text: 围绕一次挂号，说明数据如何保持一致
+      fontSize: 18
+      color: "#D8E4DC"
+      bold: false
+      fontFamily: Microsoft YaHei
+      lineHeight: 1.2
+      align:
+        - left
+        - top
+  - elementId: line
+    elementType: line
+    bounds:
+      - 58
+      - 257
+      - 840
+      - 1
+    viewBox:
+      - 840
+      - 1
+    points: 0,0.5 840,0.5
+    curve: sharp
+    border:
+      style: solid
+      width: 1
+      color: "#688D83"
+  - elementId: topics-title
+    elementType: text
+    bounds:
+      - 58
+      - 292
+      - 150
+      - 24
+    content:
+      text: 本部分讲解内容
+      fontSize: 15
+      color: "#BFD0C7"
+      bold: true
+      fontFamily: Microsoft YaHei
+      lineHeight: 1.2
+      align:
+        - left
+        - top
+  - elementId: topics
+    elementType: text
+    bounds:
+      - 58
+      - 336
+      - 660
+      - 90
+    content:
+      text: |-
+        01  数据库表与核心业务关系
+        02  原子扣号、防重复与事务回滚
+        03  取消挂号、支付处理与号源回补
+      fontSize: 18
+      color: "#FFFDF8"
+      bold: false
+      fontFamily: Microsoft YaHei
+      lineHeight: 1.65
+      align:
+        - left
+        - top

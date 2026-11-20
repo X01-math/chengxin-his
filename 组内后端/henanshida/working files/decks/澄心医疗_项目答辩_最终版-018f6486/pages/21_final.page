@@ -1,0 +1,60 @@
+pageType: final
+background:
+  type: solid
+  color: "#174E4B"
+elements:
+  - elementId: bg
+    elementType: shape
+    bounds: [0, 0, 960, 540]
+    shapeName: rect
+    fill: {type: solid, color: "#174E4B"}
+  - elementId: accent
+    elementType: shape
+    bounds: [0, 0, 16, 540]
+    shapeName: rect
+    fill: {type: solid, color: "#C46542"}
+  - elementId: endtag
+    elementType: text
+    bounds: [58, 48, 500, 20]
+    content:
+      text: CHENGXIN MEDICAL · PROJECT DEFENSE
+      fontSize: 10
+      color: "#BFD0C7"
+      bold: true
+      fontFamily: Microsoft YaHei
+      align: [left, top]
+  - elementId: thanks
+    elementType: text
+    bounds: [80, 165, 800, 92]
+    content:
+      text: 感谢聆听
+      fontSize: 58
+      color: "#FFFDF8"
+      bold: true
+      fontFamily: Microsoft YaHei
+      align: [center, middle]
+  - elementId: subtitle
+    elementType: text
+    bounds: [80, 278, 800, 38]
+    content:
+      text: 恳请各位老师批评指正
+      fontSize: 22
+      color: "#D8E4DC"
+      fontFamily: Microsoft YaHei
+      align: [center, middle]
+  - elementId: line
+    elementType: line
+    bounds: [350, 350, 260, 1]
+    viewBox: [260, 1]
+    points: 0,0.5 260,0.5
+    curve: sharp
+    border: {style: solid, width: 1, color: "#688D83"}
+  - elementId: footer
+    elementType: text
+    bounds: [80, 480, 800, 20]
+    content:
+      text: 澄心医疗 · 智慧医疗管理平台
+      fontSize: 11
+      color: "#BFD0C7"
+      fontFamily: Microsoft YaHei
+      align: [center, middle]

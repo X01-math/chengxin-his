@@ -1,0 +1,540 @@
+pageType: content
+background:
+  type: solid
+  color: '#F5F2EB'
+elements:
+- elementId: bg
+  elementType: shape
+  bounds:
+  - 0
+  - 0
+  - 960
+  - 540
+  shapeName: rect
+  fill:
+    type: solid
+    color: '#F5F2EB'
+- elementId: kicker
+  elementType: text
+  bounds:
+  - 48
+  - 24
+  - 620
+  - 20
+  content:
+    text: 03 核心实现
+    fontSize: 10
+    color: '#C46542'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - left
+    - top
+- elementId: title
+  elementType: text
+  bounds:
+  - 48
+  - 52
+  - 820
+  - 50
+  content:
+    text: 第一部分：统一登录入口，按角色决定菜单与数据边界
+    fontSize: 30
+    color: '#172C2D'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - left
+    - top
+- elementId: headline
+  elementType: line
+  bounds:
+  - 48
+  - 112
+  - 864
+  - 1
+  viewBox:
+  - 864
+  - 1
+  points: 0,0.5 864,0.5
+  curve: sharp
+  border:
+    style: solid
+    width: 1
+    color: '#CBD2CB'
+- elementId: foot
+  elementType: text
+  bounds:
+  - 48
+  - 510
+  - 350
+  - 15
+  content:
+    text: 澄心医疗 · 智慧医疗管理平台
+    fontSize: 9
+    color: '#687978'
+    bold: false
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - left
+    - top
+- elementId: section
+  elementType: text
+  bounds:
+  - 690
+  - 510
+  - 170
+  - 15
+  content:
+    text: 第一部分 · 后端与系统管理
+    fontSize: 9
+    color: '#687978'
+    bold: false
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - right
+    - top
+- elementId: num
+  elementType: text
+  bounds:
+  - 880
+  - 500
+  - 32
+  - 24
+  content:
+    text: '07'
+    fontSize: 14
+    color: '#C46542'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - right
+    - top
+- elementId: loginbg
+  elementType: shape
+  bounds:
+  - 55
+  - 158
+  - 175
+  - 83
+  shapeName: rect
+  fill:
+    type: solid
+    color: '#FFFDF8'
+  border:
+    style: solid
+    width: 1
+    color: '#CBD2CB'
+- elementId: loginbar
+  elementType: shape
+  bounds:
+  - 55
+  - 158
+  - 4
+  - 83
+  shapeName: rect
+  fill:
+    type: solid
+    color: '#174E4B'
+- elementId: logint
+  elementType: text
+  bounds:
+  - 70
+  - 170
+  - 150
+  - 24
+  content:
+    text: 登录校验
+    fontSize: 16
+    color: '#172C2D'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - left
+    - top
+- elementId: logins
+  elementType: text
+  bounds:
+  - 70
+  - 199
+  - 150
+  - 36
+  content:
+    text: '手机号 + 邮箱
+
+      账号必须为启用状态'
+    fontSize: 11
+    color: '#687978'
+    bold: false
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.3
+    align:
+    - left
+    - top
+- elementId: tokenbg
+  elementType: shape
+  bounds:
+  - 294
+  - 158
+  - 175
+  - 83
+  shapeName: rect
+  fill:
+    type: solid
+    color: '#FFFDF8'
+  border:
+    style: solid
+    width: 1
+    color: '#CBD2CB'
+- elementId: tokenbar
+  elementType: shape
+  bounds:
+  - 294
+  - 158
+  - 4
+  - 83
+  shapeName: rect
+  fill:
+    type: solid
+    color: '#C46542'
+- elementId: tokent
+  elementType: text
+  bounds:
+  - 309
+  - 170
+  - 150
+  - 24
+  content:
+    text: 签发会话
+    fontSize: 16
+    color: '#172C2D'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - left
+    - top
+- elementId: tokens
+  elementType: text
+  bounds:
+  - 309
+  - 199
+  - 150
+  - 36
+  content:
+    text: '随机 UUID Token
+
+      8 小时有效期'
+    fontSize: 11
+    color: '#687978'
+    bold: false
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.3
+    align:
+    - left
+    - top
+- elementId: rolebg
+  elementType: shape
+  bounds:
+  - 533
+  - 158
+  - 175
+  - 83
+  shapeName: rect
+  fill:
+    type: solid
+    color: '#FFFDF8'
+  border:
+    style: solid
+    width: 1
+    color: '#CBD2CB'
+- elementId: rolebar
+  elementType: shape
+  bounds:
+  - 533
+  - 158
+  - 4
+  - 83
+  shapeName: rect
+  fill:
+    type: solid
+    color: '#174E4B'
+- elementId: rolet
+  elementType: text
+  bounds:
+  - 548
+  - 170
+  - 150
+  - 24
+  content:
+    text: 身份判定
+    fontSize: 16
+    color: '#172C2D'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - left
+    - top
+- elementId: roles
+  elementType: text
+  bounds:
+  - 548
+  - 199
+  - 150
+  - 36
+  content:
+    text: 'ADMIN / STAFF
+
+      PATIENT'
+    fontSize: 11
+    color: '#687978'
+    bold: false
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.3
+    align:
+    - left
+    - top
+- elementId: menubg
+  elementType: shape
+  bounds:
+  - 748
+  - 158
+  - 160
+  - 83
+  shapeName: rect
+  fill:
+    type: solid
+    color: '#FFFDF8'
+  border:
+    style: solid
+    width: 1
+    color: '#CBD2CB'
+- elementId: menubar
+  elementType: shape
+  bounds:
+  - 748
+  - 158
+  - 4
+  - 83
+  shapeName: rect
+  fill:
+    type: solid
+    color: '#174E4B'
+- elementId: menut
+  elementType: text
+  bounds:
+  - 763
+  - 170
+  - 135
+  - 24
+  content:
+    text: 前端跳转
+    fontSize: 16
+    color: '#172C2D'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - left
+    - top
+- elementId: menus
+  elementType: text
+  bounds:
+  - 763
+  - 199
+  - 135
+  - 36
+  content:
+    text: '管理后台或
+
+      患者门户'
+    fontSize: 11
+    color: '#687978'
+    bold: false
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.3
+    align:
+    - left
+    - top
+- elementId: ar231
+  elementType: line
+  bounds:
+  - 231
+  - 198
+  - 60
+  - 1
+  viewBox:
+  - 60
+  - 1
+  points: 0,0.5 60,0.5
+  curve: sharp
+  border:
+    style: solid
+    width: 2
+    color: '#86A497'
+  arrow:
+  - null
+  - stealth
+- elementId: ar470
+  elementType: line
+  bounds:
+  - 470
+  - 198
+  - 60
+  - 1
+  viewBox:
+  - 60
+  - 1
+  points: 0,0.5 60,0.5
+  curve: sharp
+  border:
+    style: solid
+    width: 2
+    color: '#86A497'
+  arrow:
+  - null
+  - stealth
+- elementId: ar709
+  elementType: line
+  bounds:
+  - 709
+  - 198
+  - 60
+  - 1
+  viewBox:
+  - 60
+  - 1
+  points: 0,0.5 60,0.5
+  curve: sharp
+  border:
+    style: solid
+    width: 2
+    color: '#86A497'
+  arrow:
+  - null
+  - stealth
+- elementId: rules-title
+  elementType: text
+  bounds:
+  - 55
+  - 290
+  - 210
+  - 28
+  content:
+    text: 系统管理能力
+    fontSize: 18
+    color: '#172C2D'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - left
+    - top
+- elementId: rules
+  elementType: text
+  bounds:
+  - 55
+  - 332
+  - 355
+  - 120
+  content:
+    text: '科室 / 医护 / 职称
+
+      角色 / 菜单 / 字典
+
+      统一 Result 响应与全局异常处理'
+    fontSize: 16
+    color: '#172C2D'
+    bold: false
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.55
+    align:
+    - left
+    - top
+- elementId: split
+  elementType: line
+  bounds:
+  - 447
+  - 290
+  - 1
+  - 147
+  viewBox:
+  - 1
+  - 147
+  points: 0,0 0,147
+  curve: sharp
+  border:
+    style: solid
+    width: 3
+    color: '#174E4B'
+- elementId: security-title
+  elementType: text
+  bounds:
+  - 486
+  - 290
+  - 330
+  - 28
+  content:
+    text: 患者端越权防护
+    fontSize: 18
+    color: '#172C2D'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - left
+    - top
+- elementId: security
+  elementType: text
+  bounds:
+  - 486
+  - 332
+  - 415
+  - 110
+  content:
+    text: '只有 PATIENT 角色且绑定 patientId 才能访问患者接口。
+
+      本人记录、支付单、取消挂号均使用登录态中的患者主键过滤。'
+    fontSize: 16
+    color: '#172C2D'
+    bold: false
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.45
+    align:
+    - left
+    - top
+- elementId: speaker-badge
+  elementType: shape
+  bounds:
+  - 748
+  - 20
+  - 164
+  - 25
+  shapeName: rect
+  fill:
+    type: solid
+    color: '#E8ECE5'
+- elementId: speaker
+  elementType: text
+  bounds:
+  - 748
+  - 25
+  - 164
+  - 15
+  content:
+    text: 当前讲解：第一部分
+    fontSize: 10
+    color: '#174E4B'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - center
+    - top

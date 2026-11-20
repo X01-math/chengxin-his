@@ -1,0 +1,23 @@
+<template>
+	<div class="records-page"><header class="page-heading"><div><span>MY APPOINTMENTS</span><h1>我的挂号</h1><p>管理您的就诊安排，及时了解预约状态</p></div><router-link to="/patient/booking"><el-icon><Plus /></el-icon>新建预约</router-link></header>
+		<section class="records-panel"><div class="records-toolbar"><div class="status-tabs"><button v-for="tab in tabs" :key="tab.value" :class="{active:status===tab.value}" @click="status=tab.value;loadRecords">{{ tab.label }}</button></div><el-button :icon="Refresh" circle @click="loadRecords" /></div>
+		<el-skeleton v-if="loading" :rows="5" animated /><div v-else-if="records.length" class="record-list"><article v-for="item in records" :key="item.id"><div class="record-date"><b>{{ item.regDate?.slice(5).replace('-','/') }}</b><small>{{ periodText(item.regPeriod) }}</small></div><div class="record-main"><div><h3>{{ item.deptName }}<span>·</span>{{ item.doctorName }}</h3><el-tag :type="statusType(item.status)" size="small" effect="light">{{ statusText(item.status) }}</el-tag></div><p>{{ item.titleName || '门诊医生' }}<i></i>{{ item.regType === '2' ? '复诊' : '初诊' }}<i></i>挂号费 ¥{{ item.regFee }}</p><small>挂号单号：{{ item.regNo }}</small></div><div class="record-action"><el-button v-if="item.status==='1'&&canCancel(item)" type="danger" plain size="small" @click="cancel(item)">取消挂号</el-button><span v-else-if="item.status==='1'">请按时就诊</span></div></article></div><el-empty v-else description="暂无相关挂号记录"><router-link to="/patient/booking">预约挂号</router-link></el-empty></section>
+	</div>
+</template>
+<script setup>
+import { onMounted, ref } from 'vue'
+import { ElMessageBox } from 'element-plus'
+import { Plus, Refresh } from '@element-plus/icons-vue'
+import { get, post } from '@/util/axios'
+const records=ref([]),status=ref(''),loading=ref(false)
+const tabs=[{label:'全部记录',value:''},{label:'待就诊',value:'1'},{label:'已就诊',value:'2'},{label:'已取消',value:'3'}]
+const periodText=value=>({'1':'上午','2':'下午','3':'夜间'}[value]||value),statusText=value=>({'1':'待就诊','2':'已就诊','3':'已取消'}[value]||value),statusType=value=>({'1':'success','2':'primary','3':'info'}[value]||'info')
+const canCancel=item=>new Date(`${item.regDate}T23:59:59`)>=new Date()
+async function loadRecords(){loading.value=true;records.value=await get('/patient/registrations',{status:status.value})||[];loading.value=false}
+async function cancel(item){try{await ElMessageBox.confirm(`确定取消 ${item.regDate} ${item.deptName} ${item.doctorName} 的预约吗？`,'取消挂号',{type:'warning',confirmButtonText:'确认取消',cancelButtonText:'保留预约'})}catch{return}const result=await post('/patient/cancel',{id:item.id});if(result)await loadRecords()}
+onMounted(loadRecords)
+</script>
+<style scoped lang="scss">
+.page-heading{display:flex;align-items:center;justify-content:space-between;margin-bottom:26px}.page-heading>div>span{color:#739ac0;font-size:9px;letter-spacing:2px}.page-heading h1{margin:9px 0 11px;font-size:28px}.page-heading p{color:#8e9dad;font-size:13px}.page-heading>a{padding:10px 15px;display:flex;align-items:center;gap:6px;border-radius:10px;color:white;background:#3e89ce;text-decoration:none;font-size:12px}.records-panel{min-height:430px;padding:25px;border:1px solid #e5edf4;border-radius:20px;background:white}.records-toolbar{display:flex;align-items:center;justify-content:space-between;padding-bottom:19px;border-bottom:1px solid #edf1f5}.status-tabs{display:flex;gap:8px}.status-tabs button{padding:9px 17px;border:0;border-radius:9px;color:#8192a4;background:transparent;cursor:pointer;transition:.2s}.status-tabs button.active{color:#367fc5;background:#eaf3fc;font-weight:600}.record-list article{padding:24px 8px;display:flex;align-items:center;gap:24px;border-bottom:1px solid #edf1f5;animation:recordIn .3s both}.record-list article:last-child{border-bottom:0}.record-date{width:68px;padding:11px 5px;text-align:center;border-radius:12px;color:#4387c5;background:#edf5fc}.record-date b{display:block;font-size:17px}.record-date small{display:block;margin-top:4px;font-size:10px}.record-main{flex:1}.record-main>div{display:flex;align-items:center;gap:13px}.record-main h3{font-size:15px}.record-main h3 span{margin:0 8px;color:#b6c0ca}.record-main p{margin:11px 0 8px;color:#758ba1;font-size:11px}.record-main p i{display:inline-block;height:10px;margin:0 11px;border-left:1px solid #dbe3ea}.record-main>small{color:#a0aeba;font-size:9px}.record-action>span{color:#88a194;font-size:10px}.records-panel a{color:#3f87c8}
+@keyframes recordIn{from{opacity:0;transform:translateY(6px)}}@media(max-width:600px){.records-panel{padding:15px}.status-tabs{gap:0}.status-tabs button{padding:8px 10px;font-size:11px}.record-list article{gap:12px}.record-main p i{margin:0 5px}.record-action .el-button{padding:8px}.page-heading h1{font-size:25px}}
+</style>

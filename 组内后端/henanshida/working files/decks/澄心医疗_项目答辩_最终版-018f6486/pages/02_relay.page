@@ -1,0 +1,388 @@
+pageType: content
+background:
+  type: solid
+  color: '#F5F2EB'
+elements:
+- elementId: bg
+  elementType: shape
+  bounds:
+  - 0
+  - 0
+  - 960
+  - 540
+  shapeName: rect
+  fill:
+    type: solid
+    color: '#F5F2EB'
+- elementId: kicker
+  elementType: text
+  bounds:
+  - 48
+  - 24
+  - 620
+  - 20
+  content:
+    text: 01 项目背景与目标
+    fontSize: 10
+    color: '#C46542'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - left
+    - top
+- elementId: title
+  elementType: text
+  bounds:
+  - 48
+  - 52
+  - 820
+  - 50
+  content:
+    text: 建设目标：让门诊信息在同一套业务规则中流转
+    fontSize: 30
+    color: '#172C2D'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - left
+    - top
+- elementId: headline
+  elementType: line
+  bounds:
+  - 48
+  - 112
+  - 864
+  - 1
+  viewBox:
+  - 864
+  - 1
+  points: 0,0.5 864,0.5
+  curve: sharp
+  border:
+    style: solid
+    width: 1
+    color: '#CBD2CB'
+- elementId: foot
+  elementType: text
+  bounds:
+  - 48
+  - 510
+  - 350
+  - 15
+  content:
+    text: 澄心医疗 · 智慧医疗管理平台
+    fontSize: 9
+    color: '#687978'
+    bold: false
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - left
+    - top
+- elementId: section
+  elementType: text
+  bounds:
+  - 690
+  - 510
+  - 170
+  - 15
+  content:
+    text: 开场 · 项目概览
+    fontSize: 9
+    color: '#687978'
+    bold: false
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - right
+    - top
+- elementId: num
+  elementType: text
+  bounds:
+  - 880
+  - 500
+  - 32
+  - 24
+  content:
+    text: '02'
+    fontSize: 14
+    color: '#C46542'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - right
+    - top
+- elementId: lead
+  elementType: text
+  bounds:
+  - 48
+  - 139
+  - 780
+  - 45
+  content:
+    text: 围绕患者、医护与管理员三类使用者，统一科室、医生、排班、挂号和就诊状态。
+    fontSize: 20
+    color: '#174E4B'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - left
+    - top
+- elementId: left-title
+  elementType: text
+  bounds:
+  - 48
+  - 217
+  - 240
+  - 30
+  content:
+    text: 需要解决的问题
+    fontSize: 18
+    color: '#172C2D'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - left
+    - top
+- elementId: left-body
+  elementType: text
+  bounds:
+  - 48
+  - 260
+  - 250
+  - 160
+  content:
+    text: '01  患者难以快速判断科室与医生
+
+
+      02  排班、号源和挂号记录需要一致
+
+
+      03  管理端与患者端必须严格隔离数据'
+    fontSize: 16
+    color: '#172C2D'
+    bold: false
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.35
+    align:
+    - left
+    - top
+- elementId: split
+  elementType: line
+  bounds:
+  - 337
+  - 204
+  - 1
+  - 236
+  viewBox:
+  - 1
+  - 236
+  points: 0,0 0,236
+  curve: sharp
+  border:
+    style: solid
+    width: 3
+    color: '#174E4B'
+- elementId: right-title
+  elementType: text
+  bounds:
+  - 379
+  - 202
+  - 490
+  - 30
+  content:
+    text: 项目交付范围
+    fontSize: 18
+    color: '#172C2D'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - left
+    - top
+- elementId: n0
+  elementType: text
+  bounds:
+  - 379
+  - 249
+  - 38
+  - 26
+  content:
+    text: '01'
+    fontSize: 14
+    color: '#C46542'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - left
+    - top
+- elementId: t0
+  elementType: text
+  bounds:
+  - 428
+  - 249
+  - 110
+  - 26
+  content:
+    text: 患者服务
+    fontSize: 17
+    color: '#172C2D'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - left
+    - top
+- elementId: s0
+  elementType: text
+  bounds:
+  - 544
+  - 249
+  - 350
+  - 42
+  content:
+    text: 在线选科室、医生与时段；查看本人记录
+    fontSize: 14
+    color: '#687978'
+    bold: false
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.35
+    align:
+    - left
+    - top
+- elementId: n1
+  elementType: text
+  bounds:
+  - 379
+  - 319
+  - 38
+  - 26
+  content:
+    text: '02'
+    fontSize: 14
+    color: '#C46542'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - left
+    - top
+- elementId: t1
+  elementType: text
+  bounds:
+  - 428
+  - 319
+  - 110
+  - 26
+  content:
+    text: 门诊协同
+    fontSize: 17
+    color: '#172C2D'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - left
+    - top
+- elementId: s1
+  elementType: text
+  bounds:
+  - 544
+  - 319
+  - 350
+  - 42
+  content:
+    text: 排班、挂号、分诊、叫号与就诊完成
+    fontSize: 14
+    color: '#687978'
+    bold: false
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.35
+    align:
+    - left
+    - top
+- elementId: n2
+  elementType: text
+  bounds:
+  - 379
+  - 389
+  - 38
+  - 26
+  content:
+    text: '03'
+    fontSize: 14
+    color: '#C46542'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - left
+    - top
+- elementId: t2
+  elementType: text
+  bounds:
+  - 428
+  - 389
+  - 110
+  - 26
+  content:
+    text: 智能导航
+    fontSize: 17
+    color: '#172C2D'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - left
+    - top
+- elementId: s2
+  elementType: text
+  bounds:
+  - 544
+  - 389
+  - 350
+  - 42
+  content:
+    text: 结合真实医生和未来排班流式推荐
+    fontSize: 14
+    color: '#687978'
+    bold: false
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.35
+    align:
+    - left
+    - top
+- elementId: speaker-badge
+  elementType: shape
+  bounds:
+  - 748
+  - 20
+  - 164
+  - 25
+  shapeName: rect
+  fill:
+    type: solid
+    color: '#E8ECE5'
+- elementId: speaker
+  elementType: text
+  bounds:
+  - 748
+  - 25
+  - 164
+  - 15
+  content:
+    text: 开场与第一部分
+    fontSize: 10
+    color: '#174E4B'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - center
+    - top

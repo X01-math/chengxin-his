@@ -1,0 +1,621 @@
+pageType: content
+background:
+  type: solid
+  color: '#F5F2EB'
+elements:
+- elementId: bg
+  elementType: shape
+  bounds:
+  - 0
+  - 0
+  - 960
+  - 540
+  shapeName: rect
+  fill:
+    type: solid
+    color: '#F5F2EB'
+- elementId: kicker
+  elementType: text
+  bounds:
+  - 48
+  - 24
+  - 620
+  - 20
+  content:
+    text: 02 系统设计
+    fontSize: 10
+    color: '#C46542'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - left
+    - top
+- elementId: title
+  elementType: text
+  bounds:
+  - 48
+  - 52
+  - 820
+  - 50
+  content:
+    text: 业务流程：预约、支付、候诊与就诊状态相互衔接
+    fontSize: 30
+    color: '#172C2D'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - left
+    - top
+- elementId: headline
+  elementType: line
+  bounds:
+  - 48
+  - 112
+  - 864
+  - 1
+  viewBox:
+  - 864
+  - 1
+  points: 0,0.5 864,0.5
+  curve: sharp
+  border:
+    style: solid
+    width: 1
+    color: '#CBD2CB'
+- elementId: foot
+  elementType: text
+  bounds:
+  - 48
+  - 510
+  - 350
+  - 15
+  content:
+    text: 澄心医疗 · 智慧医疗管理平台
+    fontSize: 9
+    color: '#687978'
+    bold: false
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - left
+    - top
+- elementId: section
+  elementType: text
+  bounds:
+  - 690
+  - 510
+  - 170
+  - 15
+  content:
+    text: 开场 · 项目概览
+    fontSize: 9
+    color: '#687978'
+    bold: false
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - right
+    - top
+- elementId: num
+  elementType: text
+  bounds:
+  - 880
+  - 500
+  - 32
+  - 24
+  content:
+    text: '04'
+    fontSize: 14
+    color: '#C46542'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - right
+    - top
+- elementId: sn0
+  elementType: text
+  bounds:
+  - 48
+  - 157
+  - 45
+  - 24
+  content:
+    text: '01'
+    fontSize: 14
+    color: '#C46542'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - left
+    - top
+- elementId: st0
+  elementType: text
+  bounds:
+  - 48
+  - 194
+  - 145
+  - 28
+  content:
+    text: 选择排班
+    fontSize: 19
+    color: '#172C2D'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - left
+    - top
+- elementId: ss0
+  elementType: text
+  bounds:
+  - 48
+  - 233
+  - 145
+  - 42
+  content:
+    text: 科室 / 医生 / 日期
+    fontSize: 13
+    color: '#687978'
+    bold: false
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.35
+    align:
+    - left
+    - top
+- elementId: dot0
+  elementType: shape
+  bounds:
+  - 50
+  - 293
+  - 12
+  - 12
+  shapeName: rect
+  fill:
+    type: solid
+    color: '#174E4B'
+- elementId: arr0
+  elementType: line
+  bounds:
+  - 68
+  - 293
+  - 145
+  - 1
+  viewBox:
+  - 145
+  - 1
+  points: 0,0.5 145,0.5
+  curve: sharp
+  border:
+    style: solid
+    width: 2
+    color: '#86A497'
+  arrow:
+  - null
+  - stealth
+- elementId: sn1
+  elementType: text
+  bounds:
+  - 222
+  - 157
+  - 45
+  - 24
+  content:
+    text: '02'
+    fontSize: 14
+    color: '#C46542'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - left
+    - top
+- elementId: st1
+  elementType: text
+  bounds:
+  - 222
+  - 194
+  - 145
+  - 28
+  content:
+    text: 预约挂号
+    fontSize: 19
+    color: '#172C2D'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - left
+    - top
+- elementId: ss1
+  elementType: text
+  bounds:
+  - 222
+  - 233
+  - 145
+  - 42
+  content:
+    text: 校验并原子扣号
+    fontSize: 13
+    color: '#687978'
+    bold: false
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.35
+    align:
+    - left
+    - top
+- elementId: dot1
+  elementType: shape
+  bounds:
+  - 224
+  - 293
+  - 12
+  - 12
+  shapeName: rect
+  fill:
+    type: solid
+    color: '#174E4B'
+- elementId: arr1
+  elementType: line
+  bounds:
+  - 242
+  - 293
+  - 145
+  - 1
+  viewBox:
+  - 145
+  - 1
+  points: 0,0.5 145,0.5
+  curve: sharp
+  border:
+    style: solid
+    width: 2
+    color: '#86A497'
+  arrow:
+  - null
+  - stealth
+- elementId: sn2
+  elementType: text
+  bounds:
+  - 396
+  - 157
+  - 45
+  - 24
+  content:
+    text: '03'
+    fontSize: 14
+    color: '#C46542'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - left
+    - top
+- elementId: st2
+  elementType: text
+  bounds:
+  - 396
+  - 194
+  - 145
+  - 28
+  content:
+    text: 挂号支付
+    fontSize: 19
+    color: '#172C2D'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - left
+    - top
+- elementId: ss2
+  elementType: text
+  bounds:
+  - 396
+  - 233
+  - 145
+  - 42
+  content:
+    text: MOCK / 支付宝
+    fontSize: 13
+    color: '#687978'
+    bold: false
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.35
+    align:
+    - left
+    - top
+- elementId: dot2
+  elementType: shape
+  bounds:
+  - 398
+  - 293
+  - 12
+  - 12
+  shapeName: rect
+  fill:
+    type: solid
+    color: '#174E4B'
+- elementId: arr2
+  elementType: line
+  bounds:
+  - 416
+  - 293
+  - 145
+  - 1
+  viewBox:
+  - 145
+  - 1
+  points: 0,0.5 145,0.5
+  curve: sharp
+  border:
+    style: solid
+    width: 2
+    color: '#86A497'
+  arrow:
+  - null
+  - stealth
+- elementId: sn3
+  elementType: text
+  bounds:
+  - 570
+  - 157
+  - 45
+  - 24
+  content:
+    text: '04'
+    fontSize: 14
+    color: '#C46542'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - left
+    - top
+- elementId: st3
+  elementType: text
+  bounds:
+  - 570
+  - 194
+  - 145
+  - 28
+  content:
+    text: 分诊候诊
+    fontSize: 19
+    color: '#172C2D'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - left
+    - top
+- elementId: ss3
+  elementType: text
+  bounds:
+  - 570
+  - 233
+  - 145
+  - 42
+  content:
+    text: 生命体征与优先级
+    fontSize: 13
+    color: '#687978'
+    bold: false
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.35
+    align:
+    - left
+    - top
+- elementId: dot3
+  elementType: shape
+  bounds:
+  - 572
+  - 293
+  - 12
+  - 12
+  shapeName: rect
+  fill:
+    type: solid
+    color: '#86A497'
+- elementId: arr3
+  elementType: line
+  bounds:
+  - 590
+  - 293
+  - 145
+  - 1
+  viewBox:
+  - 145
+  - 1
+  points: 0,0.5 145,0.5
+  curve: sharp
+  border:
+    style: solid
+    width: 2
+    color: '#86A497'
+  arrow:
+  - null
+  - stealth
+- elementId: sn4
+  elementType: text
+  bounds:
+  - 744
+  - 157
+  - 45
+  - 24
+  content:
+    text: '05'
+    fontSize: 14
+    color: '#C46542'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - left
+    - top
+- elementId: st4
+  elementType: text
+  bounds:
+  - 744
+  - 194
+  - 145
+  - 28
+  content:
+    text: 叫号就诊
+    fontSize: 19
+    color: '#172C2D'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - left
+    - top
+- elementId: ss4
+  elementType: text
+  bounds:
+  - 744
+  - 233
+  - 145
+  - 42
+  content:
+    text: 过号 / 完成
+    fontSize: 13
+    color: '#687978'
+    bold: false
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.35
+    align:
+    - left
+    - top
+- elementId: dot4
+  elementType: shape
+  bounds:
+  - 746
+  - 293
+  - 12
+  - 12
+  shapeName: rect
+  fill:
+    type: solid
+    color: '#86A497'
+- elementId: state-line
+  elementType: line
+  bounds:
+  - 48
+  - 350
+  - 864
+  - 1
+  viewBox:
+  - 864
+  - 1
+  points: 0,0.5 864,0.5
+  curve: sharp
+  border:
+    style: solid
+    width: 1
+    color: '#CBD2CB'
+- elementId: state-title
+  elementType: text
+  bounds:
+  - 48
+  - 375
+  - 150
+  - 24
+  content:
+    text: 核心状态约束
+    fontSize: 16
+    color: '#172C2D'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - left
+    - top
+- elementId: state1
+  elementType: text
+  bounds:
+  - 215
+  - 370
+  - 200
+  - 55
+  content:
+    text: '挂号：1 待就诊
+
+      　　　2 已完成 / 3 已取消'
+    fontSize: 14
+    color: '#172C2D'
+    bold: false
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.5
+    align:
+    - left
+    - top
+- elementId: state2
+  elementType: text
+  bounds:
+  - 464
+  - 370
+  - 190
+  - 55
+  content:
+    text: '队列：0 待叫号
+
+      　　　1 叫号中 / 2 完成 / 3 过号'
+    fontSize: 14
+    color: '#172C2D'
+    bold: false
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.5
+    align:
+    - left
+    - top
+- elementId: state3
+  elementType: text
+  bounds:
+  - 718
+  - 370
+  - 194
+  - 55
+  content:
+    text: '支付：UNPAID → PAID
+
+      　　　→ CLOSED / REFUNDED'
+    fontSize: 13
+    color: '#172C2D'
+    bold: false
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.5
+    align:
+    - left
+    - top
+- elementId: speaker-badge
+  elementType: shape
+  bounds:
+  - 748
+  - 20
+  - 164
+  - 25
+  shapeName: rect
+  fill:
+    type: solid
+    color: '#E8ECE5'
+- elementId: speaker
+  elementType: text
+  bounds:
+  - 748
+  - 25
+  - 164
+  - 15
+  content:
+    text: 开场与第一部分
+    fontSize: 10
+    color: '#174E4B'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - center
+    - top

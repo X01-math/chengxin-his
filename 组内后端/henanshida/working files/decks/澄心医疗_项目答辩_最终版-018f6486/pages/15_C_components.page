@@ -1,0 +1,265 @@
+pageType: content
+background:
+  type: solid
+  color: '#F5F2EB'
+elements:
+- elementId: bg
+  elementType: shape
+  bounds:
+  - 0
+  - 0
+  - 960
+  - 540
+  shapeName: rect
+  fill:
+    type: solid
+    color: '#F5F2EB'
+- elementId: kicker
+  elementType: text
+  bounds:
+  - 48
+  - 24
+  - 620
+  - 20
+  content:
+    text: 第三部分 / REUSABLE FRONTEND
+    fontSize: 10
+    color: '#C46542'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - left
+    - top
+- elementId: title
+  elementType: text
+  bounds:
+  - 48
+  - 52
+  - 820
+  - 50
+  content:
+    text: 通用组件与请求封装减少重复代码，也统一交互反馈
+    fontSize: 30
+    color: '#172C2D'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - left
+    - top
+- elementId: headline
+  elementType: line
+  bounds:
+  - 48
+  - 112
+  - 864
+  - 1
+  viewBox:
+  - 864
+  - 1
+  points: 0,0.5 864,0.5
+  curve: sharp
+  border:
+    style: solid
+    width: 1
+    color: '#CBD2CB'
+- elementId: foot
+  elementType: text
+  bounds:
+  - 48
+  - 510
+  - 350
+  - 15
+  content:
+    text: 澄心医疗 · 智慧医疗管理平台
+    fontSize: 9
+    color: '#687978'
+    bold: false
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - left
+    - top
+- elementId: section
+  elementType: text
+  bounds:
+  - 690
+  - 510
+  - 170
+  - 15
+  content:
+    text: 第三部分 · 管理端前端
+    fontSize: 9
+    color: '#687978'
+    bold: false
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - right
+    - top
+- elementId: num
+  elementType: text
+  bounds:
+  - 880
+  - 500
+  - 32
+  - 24
+  content:
+    text: '15'
+    fontSize: 14
+    color: '#C46542'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - right
+    - top
+- elementId: component-title
+  elementType: text
+  bounds:
+  - 48
+  - 144
+  - 250
+  - 28
+  content:
+    text: 页面组件的复用方式
+    fontSize: 20
+    color: '#172C2D'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - left
+    - top
+- elementId: component
+  elementType: text
+  bounds:
+  - 48
+  - 190
+  - 370
+  - 198
+  content:
+    text: '列表页：条件查询 + 分页表格
+
+      编辑器：新增 / 编辑共用弹窗
+
+      状态：字典映射 + 标签颜色
+
+      操作：保存后关闭弹窗并刷新
+
+      危险操作：确认后再提交
+
+      布局：动态菜单 + RouterView'
+    fontSize: 16
+    color: '#172C2D'
+    bold: false
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.65
+    align:
+    - left
+    - top
+- elementId: split
+  elementType: line
+  bounds:
+  - 455
+  - 145
+  - 1
+  - 276
+  viewBox:
+  - 1
+  - 276
+  points: 0,0 0,276
+  curve: sharp
+  border:
+    style: solid
+    width: 3
+    color: '#174E4B'
+- elementId: axios-title
+  elementType: text
+  bounds:
+  - 500
+  - 144
+  - 280
+  - 28
+  content:
+    text: Axios 统一请求链路
+    fontSize: 20
+    color: '#172C2D'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - left
+    - top
+- elementId: axios
+  elementType: text
+  bounds:
+  - 500
+  - 190
+  - 390
+  - 145
+  content:
+    text: 'GET  → params
+
+      POST → FormData
+
+
+      自动写入 Authorization
+
+      统一判断 code == 200
+
+      成功返回 content，失败显示 message'
+    fontSize: 15
+    color: '#172C2D'
+    bold: false
+    fontFamily: Consolas
+    lineHeight: 1.55
+    align:
+    - left
+    - top
+- elementId: value
+  elementType: text
+  bounds:
+  - 500
+  - 375
+  - 400
+  - 54
+  content:
+    text: 联调价值：页面只关注字段与交互， Token、参数格式和消息提示由公共模块处理。
+    fontSize: 15
+    color: '#C46542'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.45
+    align:
+    - left
+    - top
+- elementId: speaker-badge
+  elementType: shape
+  bounds:
+  - 748
+  - 20
+  - 164
+  - 25
+  shapeName: rect
+  fill:
+    type: solid
+    color: '#E8ECE5'
+- elementId: speaker
+  elementType: text
+  bounds:
+  - 748
+  - 25
+  - 164
+  - 15
+  content:
+    text: 当前讲解：第三部分
+    fontSize: 10
+    color: '#174E4B'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - center
+    - top

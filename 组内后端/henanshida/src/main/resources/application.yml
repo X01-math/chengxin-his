@@ -1,0 +1,45 @@
+server:
+  ssl:
+    enabled: false
+  port: 8081
+spring:
+  sql:
+    init:
+      mode: always
+  datasource:
+    driver-class-name: org.postgresql.Driver
+    url: jdbc:postgresql://192.168.52.129:5432/db1
+    username: postgres
+    password: 123456789
+    hikari:
+      minimum-idle: 8
+      maximum-pool-size: 20
+  data:
+    redis:
+      host: 192.168.52.129
+      port: 6379
+      database: 0
+logging:
+  level:
+    com.neuedu.mapper: debug
+alipay:
+  gateway: ${ALIPAY_GATEWAY:https://openapi-sandbox.dl.alipaydev.com/gateway.do}
+  app-id: ${ALIPAY_APP_ID:9021000172605134}
+  merchant-private-key: ${ALIPAY_PRIVATE_KEY:MIIEvAIBADANBgkqhkiG9w0BAQEFAASCBKYwggSiAgEAAoIBAQDDV9WGBXHpPcJnHBtEAJHFlLDMqI3ydGIbhsDdfogWgQY729iuLnrXrFkxFPJFB7XGhfaqgvj3N1nsjW3rTdE/YMYspJm1kERu1mL2Nu6U+GTJCD43Btp6btLLj0878TaG17j5TBytTPrY0EFm3fCZ7no0I0npVT+aZG3PjYcLa22YRGQwvlMGm2GVmh7nu2DqNSDnFBmTqVwLoqEQ1+jSYY7f8MqlvB66116LuPGzaVfh7WyZ5fSGbAL8mskEuFLUCHSBLA4zRZVsvDGEPdyxYglROrEevcItnkTBQYl8RZ6MzzQknpx7PI/EZVAr+mpmrhT5st83tmjjweU0b3pdAgMBAAECggEAN+h6p0oFqTDQ4/vqXdMf5YHB/EE9pyfiMGin6HzfbDlvVFB+upN4+yNLv71z/YfQYcpTp8emg/LmnMp5rD/wZIhJD9voVku9Gk/nsPpV3HMfPV5LmCow+5ueXz5b+hb2eS9itI8xIfSHUuh/33Yj95qGhUeYTtzkQEcAGsgx33VWvZD8ZSSYaal1tXs4XCrXIP/bV+K5xz5KmcgyNMF7bVzN0XJGU64jjqg3MtoaxrWpms0AdH/kgQpAWB2FIGI6HF3j1PwNLI9PNnfbsLuoXUGl/Avco/W8L0mcvIEy+CKfRWpqlznIZZf+oUdLpXIPb80RNcP7YWrVniddjfNX7QKBgQDgq4E1A6+bItPRjE/fr9xAPJyHYELxrihMiW88jsUz1pvbOIJW/LZc7DWWEgnO13WPMWF1OLS1J6d0CMQP+LDTuJpwQyQYFzzBNyST3aH1x9+k7igWIwa9jF64JMoIwiPTVdTEAM7pDZws3tXTXkUkWGX0EQ7qBcorIG8EQGhorwKBgQDelWPhELzOwr0oWfc6FMr6kwzrQXunewwD8pHIs1H2zCMDJs8nFKHqvbKWB9APkChaSGAHds5yqUNi4Ji6r6O4nNshq2xeiZiPx7WVzwREzK8gtaWIcA+e10xL4EIsNm6dO7tsjic+73T0XpuUtIR4GxOxHkoAETR+mx3Dhfg4swKBgBeltZnQ44Der5DUxetzZSlVt9v/48vwWsmDhbPICzWjlxAB6KYjP0aUjidXirS8tOD3f5yI9WxD2jo6WficYnBGc+rxBjGK8Jgdp7nwkAWAnieL8agy05jL14RmSuWVGZQ66oQe2ahqCFAovDTdLUXgEAsaaIl1Row3g7fc16B9AoGAd2n+Y8jvAp5HjVZ25JozK6uoyq4fAQNqttN0kxBhcN6kChTQHk9bbuzG2ubmIPNeMtGRc2+x4qIcnPeR+NYyJ+E/TxkA0tdPGhQyv2SJDcAiVJIfdMtqFfW74Rk3ZzDstz5MlzjMpV8ih9gZ7/XI/AbK0cNGQDL6ztG5biR5vzECgYBCZWKGs1FXgt4GTAYrOBJjfWaEB0iYJMGXiqPCDc+ZXxfnxW2/OTcCeQB9SyS07ht8qYsdsXJSwAvDeF1o7QkgZypaeN3Mo7WluFh4fGdsFBg8o/FOlt/Z7Tq7fHtCTa9uGeHDsreJgqzfj8dw84y3BzFaRalHF6NY2LfBR2+P6Q==}
+  alipay-public-key: ${ALIPAY_PUBLIC_KEY:MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAwNJo2tKhvLvFXBhH5QYQi3Wkr/b6UZWqdDkUlvBahDIu/i1Uw97tELT0ULiZFVgbT2pB08QpAhW5cswLjoWwwB+u1XQ93MtE9XqaSAzufYl5tqX5DJ7rH3fW6K6UW9b0VAjlsKOgJj8SP/GHin3Vq3DxHOj8eA9XXpL3TatH/EezSHndpKiyx8mhhlzsstg9qMp42nnbuxFebrXqf+esErJkHIScqfvBCLfhS140R00yTHWOvWZsJeQjqzsTMi3S1V2LX9esS905B2sA49hpsJEAbNp3vYttyPZQDTtOUYJAKw2pkUlgpqJUNOnLmqZWIWZAeF6UoY93O2ZtqE3fUwIDAQAB}
+  notify-url: ${ALIPAY_NOTIFY_URL:}
+langchain4j:
+  open-ai:
+    chat-model:
+      base-url: https://api.moonshot.cn/v1
+      api-key: sk-qsfjgkN69aFf6kVfcG2xTbeneEf78q0grkZMzckZgFWPmeBI
+      model-name: kimi-k3.1-pro
+      timeout: 300000
+      log-requests: true
+      log-responses: true
+    embedding-model:
+      base-url: https://maas.qianwenaiapi.com/compatible-mode/v1
+      api-key: sk-ws-H.YEYDHDX.ldzl.MEUCIQDHUQlHbrlQfNFOjByRYadBnX-EoRSr8cnxgrKU4T_99wIgeTo8KCtvB1_L90LiGzowR86v01_XA-85FKcH8BxlcmA
+      model-name: text-embedding-v3
+      max-segments-per-batch: 10
+

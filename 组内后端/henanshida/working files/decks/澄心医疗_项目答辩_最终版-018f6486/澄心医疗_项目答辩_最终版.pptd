@@ -1,0 +1,45 @@
+version: v2
+title: 澄心医疗智慧医疗管理平台——四部分接力答辩版
+size:
+- 960
+- 540
+theme:
+  colors:
+    primary: '#174E4B'
+    accent: '#C46542'
+    text: '#172C2D'
+    background: '#F5F2EB'
+    muted: '#687978'
+  textStyles:
+    title:
+      fontSize: 30
+      color: $text
+      fontFamily: Microsoft YaHei
+      bold: true
+    body:
+      fontSize: 16
+      color: $text
+      fontFamily: Microsoft YaHei
+      lineHeight: 1.4
+pages:
+- pages/01_cover.page
+- pages/02_relay.page
+- pages/03_relay.page
+- pages/04_relay.page
+- pages/05_relay_team.page
+- pages/06_A_divider.page
+- pages/07_relay.page
+- pages/08_A_interfaces.page
+- pages/09_B_divider.page
+- pages/10_relay.page
+- pages/11_relay.page
+- pages/12_relay.page
+- pages/13_C_divider.page
+- pages/14_relay.page
+- pages/15_C_components.page
+- pages/16_D_divider.page
+- pages/17_relay.page
+- pages/18_relay.page
+- pages/19_relay.page
+- pages/20_relay.page
+- pages/21_final.page

@@ -1,0 +1,306 @@
+pageType: content
+background:
+  type: solid
+  color: '#F5F2EB'
+elements:
+- elementId: bg
+  elementType: shape
+  bounds:
+  - 0
+  - 0
+  - 960
+  - 540
+  shapeName: rect
+  fill:
+    type: solid
+    color: '#F5F2EB'
+- elementId: kicker
+  elementType: text
+  bounds:
+  - 48
+  - 24
+  - 620
+  - 20
+  content:
+    text: 06 测试与结果
+    fontSize: 10
+    color: '#C46542'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - left
+    - top
+- elementId: title
+  elementType: text
+  bounds:
+  - 48
+  - 52
+  - 820
+  - 50
+  content:
+    text: 验证情况：后端 7 项、前端 8 项测试均通过
+    fontSize: 30
+    color: '#172C2D'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - left
+    - top
+- elementId: headline
+  elementType: line
+  bounds:
+  - 48
+  - 112
+  - 864
+  - 1
+  viewBox:
+  - 864
+  - 1
+  points: 0,0.5 864,0.5
+  curve: sharp
+  border:
+    style: solid
+    width: 1
+    color: '#CBD2CB'
+- elementId: foot
+  elementType: text
+  bounds:
+  - 48
+  - 510
+  - 350
+  - 15
+  content:
+    text: 澄心医疗 · 智慧医疗管理平台
+    fontSize: 9
+    color: '#687978'
+    bold: false
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - left
+    - top
+- elementId: section
+  elementType: text
+  bounds:
+  - 690
+  - 510
+  - 170
+  - 15
+  content:
+    text: 项目总结 · 测试证据
+    fontSize: 9
+    color: '#687978'
+    bold: false
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - right
+    - top
+- elementId: num
+  elementType: text
+  bounds:
+  - 880
+  - 500
+  - 32
+  - 24
+  content:
+    text: '19'
+    fontSize: 14
+    color: '#C46542'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - right
+    - top
+- elementId: big7
+  elementType: text
+  bounds:
+  - 48
+  - 145
+  - 150
+  - 72
+  content:
+    text: '7'
+    fontSize: 52
+    color: '#C46542'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - left
+    - top
+- elementId: big7label
+  elementType: text
+  bounds:
+  - 153
+  - 159
+  - 220
+  - 48
+  content:
+    text: '项后端服务测试
+
+      当前报告全部通过'
+    fontSize: 17
+    color: '#172C2D'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.35
+    align:
+    - left
+    - top
+- elementId: testline
+  elementType: line
+  bounds:
+  - 48
+  - 235
+  - 360
+  - 1
+  viewBox:
+  - 360
+  - 1
+  points: 0,0.5 360,0.5
+  curve: sharp
+  border:
+    style: solid
+    width: 1
+    color: '#CBD2CB'
+- elementId: backend
+  elementType: text
+  bounds:
+  - 48
+  - 259
+  - 360
+  - 86
+  content:
+    text: 'PatientPortalServiceTest：3 / 3 通过
+
+      PatientPaymentServiceTest：4 / 4 通过
+
+      覆盖预约、取消、号源与支付关键逻辑'
+    fontSize: 14
+    color: '#687978'
+    bold: false
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.55
+    align:
+    - left
+    - top
+- elementId: testsplit
+  elementType: line
+  bounds:
+  - 449
+  - 143
+  - 1
+  - 281
+  viewBox:
+  - 1
+  - 281
+  points: 0,0 0,281
+  curve: sharp
+  border:
+    style: solid
+    width: 3
+    color: '#174E4B'
+- elementId: front-title
+  elementType: text
+  bounds:
+  - 492
+  - 146
+  - 330
+  - 28
+  content:
+    text: 前端测试：8 / 8 通过
+    fontSize: 20
+    color: '#172C2D'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - left
+    - top
+- elementId: front
+  elementType: text
+  bounds:
+  - 492
+  - 193
+  - 410
+  - 108
+  content:
+    text: '接口契约测试：3 项通过
+
+      Axios 请求封装测试：5 项通过
+
+      覆盖 GET / POST 参数、FormData、Token、统一响应与异常提示。'
+    fontSize: 16
+    color: '#172C2D'
+    bold: false
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.5
+    align:
+    - left
+    - top
+- elementId: front-action
+  elementType: text
+  bounds:
+  - 492
+  - 326
+  - 400
+  - 65
+  content:
+    text: 实际执行 npm test：tests 8，pass 8，fail 0。依赖已补齐，测试代码已真实运行。
+    fontSize: 14
+    color: '#174E4B'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.45
+    align:
+    - left
+    - top
+- elementId: basis
+  elementType: text
+  bounds:
+  - 48
+  - 445
+  - 830
+  - 24
+  content:
+    text: 依据：后端 target/surefire-reports 当前报告；前端 node --test tests/*.test.js 实际运行结果。
+    fontSize: 11
+    color: '#687978'
+    bold: false
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - left
+    - top
+- elementId: speaker-badge
+  elementType: shape
+  bounds:
+  - 748
+  - 20
+  - 164
+  - 25
+  shapeName: rect
+  fill:
+    type: solid
+    color: '#E8ECE5'
+- elementId: speaker
+  elementType: text
+  bounds:
+  - 748
+  - 25
+  - 164
+  - 15
+  content:
+    text: 总结：第四部分
+    fontSize: 10
+    color: '#174E4B'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - center
+    - top

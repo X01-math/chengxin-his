@@ -1,0 +1,564 @@
+pageType: content
+background:
+  type: solid
+  color: '#F5F2EB'
+elements:
+- elementId: bg
+  elementType: shape
+  bounds:
+  - 0
+  - 0
+  - 960
+  - 540
+  shapeName: rect
+  fill:
+    type: solid
+    color: '#F5F2EB'
+- elementId: kicker
+  elementType: text
+  bounds:
+  - 48
+  - 24
+  - 620
+  - 20
+  content:
+    text: 04 界面与交互
+    fontSize: 10
+    color: '#C46542'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - left
+    - top
+- elementId: title
+  elementType: text
+  bounds:
+  - 48
+  - 52
+  - 820
+  - 50
+  content:
+    text: 第四部分：真实医生数据进入上下文，Token 流逐段返回
+    fontSize: 30
+    color: '#172C2D'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - left
+    - top
+- elementId: headline
+  elementType: line
+  bounds:
+  - 48
+  - 112
+  - 864
+  - 1
+  viewBox:
+  - 864
+  - 1
+  points: 0,0.5 864,0.5
+  curve: sharp
+  border:
+    style: solid
+    width: 1
+    color: '#CBD2CB'
+- elementId: foot
+  elementType: text
+  bounds:
+  - 48
+  - 510
+  - 350
+  - 15
+  content:
+    text: 澄心医疗 · 智慧医疗管理平台
+    fontSize: 9
+    color: '#687978'
+    bold: false
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - left
+    - top
+- elementId: section
+  elementType: text
+  bounds:
+  - 690
+  - 510
+  - 170
+  - 15
+  content:
+    text: 第四部分 · 患者端与 AI
+    fontSize: 9
+    color: '#687978'
+    bold: false
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - right
+    - top
+- elementId: num
+  elementType: text
+  bounds:
+  - 880
+  - 500
+  - 32
+  - 24
+  content:
+    text: '18'
+    fontSize: 14
+    color: '#C46542'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - right
+    - top
+- elementId: box0
+  elementType: shape
+  bounds:
+  - 48
+  - 150
+  - 142
+  - 88
+  shapeName: rect
+  fill:
+    type: solid
+    color: '#FFFDF8'
+  border:
+    style: solid
+    width: 1
+    color: '#CBD2CB'
+- elementId: t0
+  elementType: text
+  bounds:
+  - 60
+  - 166
+  - 120
+  - 24
+  content:
+    text: 患者描述
+    fontSize: 16
+    color: '#172C2D'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - center
+    - top
+- elementId: s0
+  elementType: text
+  bounds:
+  - 60
+  - 201
+  - 120
+  - 34
+  content:
+    text: 症状 / 就诊需求
+    fontSize: 11
+    color: '#687978'
+    bold: false
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.35
+    align:
+    - center
+    - top
+- elementId: ar0
+  elementType: line
+  bounds:
+  - 192
+  - 193
+  - 28
+  - 1
+  viewBox:
+  - 28
+  - 1
+  points: 0,0.5 28,0.5
+  curve: sharp
+  border:
+    style: solid
+    width: 2
+    color: '#C46542'
+  arrow:
+  - null
+  - stealth
+- elementId: box1
+  elementType: shape
+  bounds:
+  - 222
+  - 150
+  - 142
+  - 88
+  shapeName: rect
+  fill:
+    type: solid
+    color: '#FFFDF8'
+  border:
+    style: solid
+    width: 1
+    color: '#CBD2CB'
+- elementId: t1
+  elementType: text
+  bounds:
+  - 234
+  - 166
+  - 120
+  - 24
+  content:
+    text: 身份校验
+    fontSize: 16
+    color: '#172C2D'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - center
+    - top
+- elementId: s1
+  elementType: text
+  bounds:
+  - 234
+  - 201
+  - 120
+  - 34
+  content:
+    text: 患者权限 + 会话 ID
+    fontSize: 11
+    color: '#687978'
+    bold: false
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.35
+    align:
+    - center
+    - top
+- elementId: ar1
+  elementType: line
+  bounds:
+  - 366
+  - 193
+  - 28
+  - 1
+  viewBox:
+  - 28
+  - 1
+  points: 0,0.5 28,0.5
+  curve: sharp
+  border:
+    style: solid
+    width: 2
+    color: '#C46542'
+  arrow:
+  - null
+  - stealth
+- elementId: box2
+  elementType: shape
+  bounds:
+  - 396
+  - 150
+  - 142
+  - 88
+  shapeName: rect
+  fill:
+    type: solid
+    color: '#FFFDF8'
+  border:
+    style: solid
+    width: 1
+    color: '#CBD2CB'
+- elementId: t2
+  elementType: text
+  bounds:
+  - 408
+  - 166
+  - 120
+  - 24
+  content:
+    text: 上下文组装
+    fontSize: 16
+    color: '#172C2D'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - center
+    - top
+- elementId: s2
+  elementType: text
+  bounds:
+  - 408
+  - 201
+  - 120
+  - 34
+  content:
+    text: 真实医生 + 未来排班
+    fontSize: 11
+    color: '#687978'
+    bold: false
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.35
+    align:
+    - center
+    - top
+- elementId: ar2
+  elementType: line
+  bounds:
+  - 540
+  - 193
+  - 28
+  - 1
+  viewBox:
+  - 28
+  - 1
+  points: 0,0.5 28,0.5
+  curve: sharp
+  border:
+    style: solid
+    width: 2
+    color: '#C46542'
+  arrow:
+  - null
+  - stealth
+- elementId: box3
+  elementType: shape
+  bounds:
+  - 570
+  - 150
+  - 142
+  - 88
+  shapeName: rect
+  fill:
+    type: solid
+    color: '#FFFDF8'
+  border:
+    style: solid
+    width: 1
+    color: '#CBD2CB'
+- elementId: t3
+  elementType: text
+  bounds:
+  - 582
+  - 166
+  - 120
+  - 24
+  content:
+    text: 模型生成
+    fontSize: 16
+    color: '#172C2D'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - center
+    - top
+- elementId: s3
+  elementType: text
+  bounds:
+  - 582
+  - 201
+  - 120
+  - 34
+  content:
+    text: LangChain4j / Kimi
+    fontSize: 11
+    color: '#687978'
+    bold: false
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.35
+    align:
+    - center
+    - top
+- elementId: ar3
+  elementType: line
+  bounds:
+  - 714
+  - 193
+  - 28
+  - 1
+  viewBox:
+  - 28
+  - 1
+  points: 0,0.5 28,0.5
+  curve: sharp
+  border:
+    style: solid
+    width: 2
+    color: '#C46542'
+  arrow:
+  - null
+  - stealth
+- elementId: box4
+  elementType: shape
+  bounds:
+  - 744
+  - 150
+  - 142
+  - 88
+  shapeName: rect
+  fill:
+    type: solid
+    color: '#FFFDF8'
+  border:
+    style: solid
+    width: 1
+    color: '#CBD2CB'
+- elementId: t4
+  elementType: text
+  bounds:
+  - 756
+  - 166
+  - 120
+  - 24
+  content:
+    text: 流式渲染
+    fontSize: 16
+    color: '#172C2D'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - center
+    - top
+- elementId: s4
+  elementType: text
+  bounds:
+  - 756
+  - 201
+  - 120
+  - 34
+  content:
+    text: fetch Reader 增量显示
+    fontSize: 11
+    color: '#687978'
+    bold: false
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.35
+    align:
+    - center
+    - top
+- elementId: mem-title
+  elementType: text
+  bounds:
+  - 48
+  - 286
+  - 200
+  - 26
+  content:
+    text: 会话记忆与安全约束
+    fontSize: 18
+    color: '#172C2D'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - left
+    - top
+- elementId: mem
+  elementType: text
+  bounds:
+  - 48
+  - 326
+  - 390
+  - 105
+  content:
+    text: '• 每用户、每会话独立 memoryId
+
+      • 最近 20 条消息窗口
+
+      • Redis 主存储，PostgreSQL 保存快照
+
+      • 不诊断、不开药、不编造医生
+
+      • 急症优先提示 120 或急诊'
+    fontSize: 15
+    color: '#172C2D'
+    bold: false
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.55
+    align:
+    - left
+    - top
+- elementId: split
+  elementType: line
+  bounds:
+  - 482
+  - 290
+  - 1
+  - 140
+  viewBox:
+  - 1
+  - 140
+  points: 0,0 0,140
+  curve: sharp
+  border:
+    style: solid
+    width: 3
+    color: '#174E4B'
+- elementId: stream-title
+  elementType: text
+  bounds:
+  - 525
+  - 286
+  - 220
+  - 26
+  content:
+    text: 流式输出链路
+    fontSize: 18
+    color: '#172C2D'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - left
+    - top
+- elementId: stream
+  elementType: text
+  bounds:
+  - 525
+  - 326
+  - 380
+  - 105
+  content:
+    text: 'TokenStream.onPartialResponse
+
+      → StreamingResponseBody 写出并 flush
+
+      → 浏览器 ReadableStream 逐段解码
+
+      → 更新聊天气泡并自动滚动'
+    fontSize: 14
+    color: '#172C2D'
+    bold: false
+    fontFamily: Consolas
+    lineHeight: 1.6
+    align:
+    - left
+    - top
+- elementId: speaker-badge
+  elementType: shape
+  bounds:
+  - 748
+  - 20
+  - 164
+  - 25
+  shapeName: rect
+  fill:
+    type: solid
+    color: '#E8ECE5'
+- elementId: speaker
+  elementType: text
+  bounds:
+  - 748
+  - 25
+  - 164
+  - 15
+  content:
+    text: 当前讲解：第四部分
+    fontSize: 10
+    color: '#174E4B'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - center
+    - top

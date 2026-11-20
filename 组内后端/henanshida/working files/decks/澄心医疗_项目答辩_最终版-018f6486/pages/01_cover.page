@@ -1,0 +1,405 @@
+pageType: cover
+background:
+  type: solid
+  color: "#F5F2EB"
+elements:
+  - elementId: bg
+    elementType: shape
+    bounds:
+      - 0
+      - 0
+      - 960
+      - 540
+    shapeName: rect
+    fill:
+      type: solid
+      color: "#F5F2EB"
+  - elementId: left
+    elementType: shape
+    bounds:
+      - 0
+      - 0
+      - 586
+      - 540
+    shapeName: rect
+    fill:
+      type: solid
+      color: "#174E4B"
+  - elementId: rust
+    elementType: shape
+    bounds:
+      - 586
+      - 0
+      - 14
+      - 540
+    shapeName: rect
+    fill:
+      type: solid
+      color: "#C46542"
+  - elementId: tag
+    elementType: text
+    bounds:
+      - 52
+      - 45
+      - 450
+      - 22
+    content:
+      text: SOFTWARE ENGINEERING · PROJECT DEFENSE
+      fontSize: 11
+      color: "#BFD0C7"
+      bold: true
+      fontFamily: Microsoft YaHei
+      lineHeight: 1.2
+      align:
+        - left
+        - top
+  - elementId: title
+    elementType: text
+    bounds:
+      - 52
+      - 125
+      - 480
+      - 140
+    content:
+      text: |-
+        澄心医疗
+        智慧医疗管理平台
+      fontSize: 43
+      color: "#FFFDF8"
+      bold: true
+      fontFamily: Microsoft YaHei
+      lineHeight: 1.18
+      align:
+        - left
+        - top
+  - elementId: sub
+    elementType: text
+    bounds:
+      - 54
+      - 286
+      - 450
+      - 58
+    content:
+      text: 门诊业务协同 × 患者在线服务 × AI 就医导航
+      fontSize: 19
+      color: "#DDE7DF"
+      bold: false
+      fontFamily: Microsoft YaHei
+      lineHeight: 1.4
+      align:
+        - left
+        - top
+  - elementId: coverline
+    elementType: line
+    bounds:
+      - 54
+      - 375
+      - 420
+      - 1
+    viewBox:
+      - 420
+      - 1
+    points: 0,0.5 420,0.5
+    curve: sharp
+    border:
+      style: solid
+      width: 1
+      color: "#688D83"
+  - elementId: meta
+    elementType: text
+    bounds:
+      - 54
+      - 395
+      - 420
+      - 55
+    content:
+      text: <p></p>
+      fontSize: 14
+      color: "#DDE7DF"
+      bold: false
+      fontFamily: Microsoft YaHei
+      lineHeight: 1.5
+      align:
+        - left
+        - top
+  - elementId: r-k
+    elementType: text
+    bounds:
+      - 644
+      - 46
+      - 250
+      - 20
+    content:
+      text: OUTPATIENT SERVICE MAP
+      fontSize: 10
+      color: "#C46542"
+      bold: true
+      fontFamily: Microsoft YaHei
+      lineHeight: 1.2
+      align:
+        - left
+        - top
+  - elementId: r-title
+    elementType: text
+    bounds:
+      - 644
+      - 84
+      - 250
+      - 60
+    content:
+      text: |-
+        从一次预约
+        到一次就诊
+      fontSize: 28
+      color: "#172C2D"
+      bold: true
+      fontFamily: Microsoft YaHei
+      lineHeight: 1.2
+      align:
+        - left
+        - top
+  - elementId: ci0
+    elementType: icon
+    bounds:
+      - 650
+      - 172
+      - 25
+      - 25
+    iconName: fas:calendar-check
+    fill:
+      type: solid
+      color: "#174E4B"
+  - elementId: ct0
+    elementType: text
+    bounds:
+      - 692
+      - 171
+      - 160
+      - 28
+    content:
+      text: 预约挂号
+      fontSize: 17
+      color: "#172C2D"
+      bold: true
+      fontFamily: Microsoft YaHei
+      lineHeight: 1.2
+      align:
+        - left
+        - top
+  - elementId: cn0
+    elementType: text
+    bounds:
+      - 855
+      - 172
+      - 32
+      - 24
+    content:
+      text: "01"
+      fontSize: 12
+      color: "#C46542"
+      bold: true
+      fontFamily: Microsoft YaHei
+      lineHeight: 1.2
+      align:
+        - right
+        - top
+  - elementId: cv0
+    elementType: line
+    bounds:
+      - 662
+      - 204
+      - 1
+      - 32
+    viewBox:
+      - 1
+      - 32
+    points: 0,0 0,32
+    curve: sharp
+    border:
+      style: solid
+      width: 2
+      color: "#86A497"
+  - elementId: ci1
+    elementType: icon
+    bounds:
+      - 650
+      - 244
+      - 25
+      - 25
+    iconName: fas:clipboard-check
+    fill:
+      type: solid
+      color: "#174E4B"
+  - elementId: ct1
+    elementType: text
+    bounds:
+      - 692
+      - 243
+      - 160
+      - 28
+    content:
+      text: 分诊候诊
+      fontSize: 17
+      color: "#172C2D"
+      bold: true
+      fontFamily: Microsoft YaHei
+      lineHeight: 1.2
+      align:
+        - left
+        - top
+  - elementId: cn1
+    elementType: text
+    bounds:
+      - 855
+      - 244
+      - 32
+      - 24
+    content:
+      text: "02"
+      fontSize: 12
+      color: "#C46542"
+      bold: true
+      fontFamily: Microsoft YaHei
+      lineHeight: 1.2
+      align:
+        - right
+        - top
+  - elementId: cv1
+    elementType: line
+    bounds:
+      - 662
+      - 276
+      - 1
+      - 32
+    viewBox:
+      - 1
+      - 32
+    points: 0,0 0,32
+    curve: sharp
+    border:
+      style: solid
+      width: 2
+      color: "#86A497"
+  - elementId: ci2
+    elementType: icon
+    bounds:
+      - 650
+      - 316
+      - 25
+      - 25
+    iconName: fas:user-doctor
+    fill:
+      type: solid
+      color: "#174E4B"
+  - elementId: ct2
+    elementType: text
+    bounds:
+      - 692
+      - 315
+      - 160
+      - 28
+    content:
+      text: 叫号就诊
+      fontSize: 17
+      color: "#172C2D"
+      bold: true
+      fontFamily: Microsoft YaHei
+      lineHeight: 1.2
+      align:
+        - left
+        - top
+  - elementId: cn2
+    elementType: text
+    bounds:
+      - 855
+      - 316
+      - 32
+      - 24
+    content:
+      text: "03"
+      fontSize: 12
+      color: "#C46542"
+      bold: true
+      fontFamily: Microsoft YaHei
+      lineHeight: 1.2
+      align:
+        - right
+        - top
+  - elementId: cv2
+    elementType: line
+    bounds:
+      - 662
+      - 348
+      - 1
+      - 32
+    viewBox:
+      - 1
+      - 32
+    points: 0,0 0,32
+    curve: sharp
+    border:
+      style: solid
+      width: 2
+      color: "#86A497"
+  - elementId: ci3
+    elementType: icon
+    bounds:
+      - 650
+      - 388
+      - 25
+      - 25
+    iconName: fas:file-medical
+    fill:
+      type: solid
+      color: "#174E4B"
+  - elementId: ct3
+    elementType: text
+    bounds:
+      - 692
+      - 387
+      - 160
+      - 28
+    content:
+      text: 记录归档
+      fontSize: 17
+      color: "#172C2D"
+      bold: true
+      fontFamily: Microsoft YaHei
+      lineHeight: 1.2
+      align:
+        - left
+        - top
+  - elementId: cn3
+    elementType: text
+    bounds:
+      - 855
+      - 388
+      - 32
+      - 24
+    content:
+      text: "04"
+      fontSize: 12
+      color: "#C46542"
+      bold: true
+      fontFamily: Microsoft YaHei
+      lineHeight: 1.2
+      align:
+        - right
+        - top
+  - elementId: cover-foot
+    elementType: text
+    bounds:
+      - 644
+      - 486
+      - 245
+      - 18
+    content:
+      text: VUE 3  /  SPRING BOOT  /  AI
+      fontSize: 10
+      color: "#687978"
+      bold: true
+      fontFamily: Microsoft YaHei
+      lineHeight: 1.2
+      align:
+        - left
+        - top

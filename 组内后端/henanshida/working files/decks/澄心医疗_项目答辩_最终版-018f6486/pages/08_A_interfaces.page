@@ -1,0 +1,559 @@
+pageType: content
+background:
+  type: solid
+  color: '#F5F2EB'
+elements:
+- elementId: bg
+  elementType: shape
+  bounds:
+  - 0
+  - 0
+  - 960
+  - 540
+  shapeName: rect
+  fill:
+    type: solid
+    color: '#F5F2EB'
+- elementId: kicker
+  elementType: text
+  bounds:
+  - 48
+  - 24
+  - 620
+  - 20
+  content:
+    text: 第一部分 / SYSTEM FOUNDATION
+    fontSize: 10
+    color: '#C46542'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - left
+    - top
+- elementId: title
+  elementType: text
+  bounds:
+  - 48
+  - 52
+  - 820
+  - 50
+  content:
+    text: 系统接口采用统一分层，异常响应保持一致的格式
+    fontSize: 30
+    color: '#172C2D'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - left
+    - top
+- elementId: headline
+  elementType: line
+  bounds:
+  - 48
+  - 112
+  - 864
+  - 1
+  viewBox:
+  - 864
+  - 1
+  points: 0,0.5 864,0.5
+  curve: sharp
+  border:
+    style: solid
+    width: 1
+    color: '#CBD2CB'
+- elementId: foot
+  elementType: text
+  bounds:
+  - 48
+  - 510
+  - 350
+  - 15
+  content:
+    text: 澄心医疗 · 智慧医疗管理平台
+    fontSize: 9
+    color: '#687978'
+    bold: false
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - left
+    - top
+- elementId: section
+  elementType: text
+  bounds:
+  - 690
+  - 510
+  - 170
+  - 15
+  content:
+    text: 第一部分 · 后端与系统管理
+    fontSize: 9
+    color: '#687978'
+    bold: false
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - right
+    - top
+- elementId: num
+  elementType: text
+  bounds:
+  - 880
+  - 500
+  - 32
+  - 24
+  content:
+    text: 08
+    fontSize: 14
+    color: '#C46542'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - right
+    - top
+- elementId: lead
+  elementType: text
+  bounds:
+  - 48
+  - 137
+  - 810
+  - 42
+  content:
+    text: Controller 接收请求，Service 承载业务，Mapper 访问数据库；前端只处理统一响应结构。
+    fontSize: 19
+    color: '#174E4B'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - left
+    - top
+- elementId: p0bg
+  elementType: shape
+  bounds:
+  - 48
+  - 206
+  - 176
+  - 84
+  shapeName: rect
+  fill:
+    type: solid
+    color: '#FFFDF8'
+  border:
+    style: solid
+    width: 1
+    color: '#CBD2CB'
+- elementId: p0bar
+  elementType: shape
+  bounds:
+  - 48
+  - 206
+  - 4
+  - 84
+  shapeName: rect
+  fill:
+    type: solid
+    color: '#174E4B'
+- elementId: p0t
+  elementType: text
+  bounds:
+  - 63
+  - 218
+  - 151
+  - 24
+  content:
+    text: 前端请求
+    fontSize: 16
+    color: '#172C2D'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - left
+    - top
+- elementId: p0s
+  elementType: text
+  bounds:
+  - 63
+  - 247
+  - 151
+  - 37
+  content:
+    text: 'Axios 自动携带
+
+      Authorization'
+    fontSize: 11
+    color: '#687978'
+    bold: false
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.3
+    align:
+    - left
+    - top
+- elementId: pa0
+  elementType: line
+  bounds:
+  - 226
+  - 247
+  - 38
+  - 1
+  viewBox:
+  - 38
+  - 1
+  points: 0,0.5 38,0.5
+  curve: sharp
+  border:
+    style: solid
+    width: 2
+    color: '#86A497'
+  arrow:
+  - null
+  - stealth
+- elementId: p1bg
+  elementType: shape
+  bounds:
+  - 267
+  - 206
+  - 176
+  - 84
+  shapeName: rect
+  fill:
+    type: solid
+    color: '#FFFDF8'
+  border:
+    style: solid
+    width: 1
+    color: '#CBD2CB'
+- elementId: p1bar
+  elementType: shape
+  bounds:
+  - 267
+  - 206
+  - 4
+  - 84
+  shapeName: rect
+  fill:
+    type: solid
+    color: '#C46542'
+- elementId: p1t
+  elementType: text
+  bounds:
+  - 282
+  - 218
+  - 151
+  - 24
+  content:
+    text: Controller
+    fontSize: 16
+    color: '#172C2D'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - left
+    - top
+- elementId: p1s
+  elementType: text
+  bounds:
+  - 282
+  - 247
+  - 151
+  - 37
+  content:
+    text: '参数接收
+
+      身份与权限校验'
+    fontSize: 11
+    color: '#687978'
+    bold: false
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.3
+    align:
+    - left
+    - top
+- elementId: pa1
+  elementType: line
+  bounds:
+  - 445
+  - 247
+  - 38
+  - 1
+  viewBox:
+  - 38
+  - 1
+  points: 0,0.5 38,0.5
+  curve: sharp
+  border:
+    style: solid
+    width: 2
+    color: '#86A497'
+  arrow:
+  - null
+  - stealth
+- elementId: p2bg
+  elementType: shape
+  bounds:
+  - 486
+  - 206
+  - 176
+  - 84
+  shapeName: rect
+  fill:
+    type: solid
+    color: '#FFFDF8'
+  border:
+    style: solid
+    width: 1
+    color: '#CBD2CB'
+- elementId: p2bar
+  elementType: shape
+  bounds:
+  - 486
+  - 206
+  - 4
+  - 84
+  shapeName: rect
+  fill:
+    type: solid
+    color: '#174E4B'
+- elementId: p2t
+  elementType: text
+  bounds:
+  - 501
+  - 218
+  - 151
+  - 24
+  content:
+    text: Service
+    fontSize: 16
+    color: '#172C2D'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - left
+    - top
+- elementId: p2s
+  elementType: text
+  bounds:
+  - 501
+  - 247
+  - 151
+  - 37
+  content:
+    text: '系统管理规则
+
+      增删改查与组装'
+    fontSize: 11
+    color: '#687978'
+    bold: false
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.3
+    align:
+    - left
+    - top
+- elementId: pa2
+  elementType: line
+  bounds:
+  - 664
+  - 247
+  - 38
+  - 1
+  viewBox:
+  - 38
+  - 1
+  points: 0,0.5 38,0.5
+  curve: sharp
+  border:
+    style: solid
+    width: 2
+    color: '#86A497'
+  arrow:
+  - null
+  - stealth
+- elementId: p3bg
+  elementType: shape
+  bounds:
+  - 705
+  - 206
+  - 176
+  - 84
+  shapeName: rect
+  fill:
+    type: solid
+    color: '#FFFDF8'
+  border:
+    style: solid
+    width: 1
+    color: '#CBD2CB'
+- elementId: p3bar
+  elementType: shape
+  bounds:
+  - 705
+  - 206
+  - 4
+  - 84
+  shapeName: rect
+  fill:
+    type: solid
+    color: '#174E4B'
+- elementId: p3t
+  elementType: text
+  bounds:
+  - 720
+  - 218
+  - 151
+  - 24
+  content:
+    text: Mapper / DB
+    fontSize: 16
+    color: '#172C2D'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - left
+    - top
+- elementId: p3s
+  elementType: text
+  bounds:
+  - 720
+  - 247
+  - 151
+  - 37
+  content:
+    text: 'MyBatis-Flex
+
+      PostgreSQL'
+    fontSize: 11
+    color: '#687978'
+    bold: false
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.3
+    align:
+    - left
+    - top
+- elementId: api-title
+  elementType: text
+  bounds:
+  - 48
+  - 339
+  - 220
+  - 26
+  content:
+    text: 系统管理接口范围
+    fontSize: 18
+    color: '#172C2D'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - left
+    - top
+- elementId: api
+  elementType: text
+  bounds:
+  - 48
+  - 379
+  - 380
+  - 78
+  content:
+    text: '科室 / 医护 / 职称
+
+      角色 / 菜单 / 字典
+
+      角色授权与菜单树维护'
+    fontSize: 16
+    color: '#172C2D'
+    bold: false
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.5
+    align:
+    - left
+    - top
+- elementId: split
+  elementType: line
+  bounds:
+  - 469
+  - 342
+  - 1
+  - 113
+  viewBox:
+  - 1
+  - 113
+  points: 0,0 0,113
+  curve: sharp
+  border:
+    style: solid
+    width: 3
+    color: '#174E4B'
+- elementId: result-title
+  elementType: text
+  bounds:
+  - 512
+  - 339
+  - 240
+  - 26
+  content:
+    text: 统一响应与异常
+    fontSize: 18
+    color: '#172C2D'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - left
+    - top
+- elementId: result
+  elementType: text
+  bounds:
+  - 512
+  - 379
+  - 390
+  - 76
+  content:
+    text: '成功：Result.success(content)
+
+      失败：Result.fail(message)
+
+      @RestControllerAdvice 捕获未处理异常'
+    fontSize: 14
+    color: '#172C2D'
+    bold: false
+    fontFamily: Consolas
+    lineHeight: 1.5
+    align:
+    - left
+    - top
+- elementId: speaker-badge
+  elementType: shape
+  bounds:
+  - 748
+  - 20
+  - 164
+  - 25
+  shapeName: rect
+  fill:
+    type: solid
+    color: '#E8ECE5'
+- elementId: speaker
+  elementType: text
+  bounds:
+  - 748
+  - 25
+  - 164
+  - 15
+  content:
+    text: 当前讲解：第一部分
+    fontSize: 10
+    color: '#174E4B'
+    bold: true
+    fontFamily: Microsoft YaHei
+    lineHeight: 1.2
+    align:
+    - center
+    - top
