@@ -8,7 +8,7 @@ spring:
       mode: always
   datasource:
     driver-class-name: org.postgresql.Driver
-    url: jdbc:postgresql://192.168.52.129:5432/db1
+    url: jdbc:postgresql://127.0.0.1:5432/db1
     username: postgres
     password: 123456789
     hikari:
@@ -16,7 +16,7 @@ spring:
       maximum-pool-size: 20
   data:
     redis:
-      host: 192.168.52.129
+      host: 127.0.0.1
       port: 6379
       database: 0
 logging:
